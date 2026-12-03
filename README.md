@@ -1,10 +1,13 @@
 # Open-Ends public website
 
-Static public website for Open-Ends. Source is maintained separately from the private company operating system.
+A dependency-free, static company site designed for Cloudflare Pages / static assets hosting.
 
-- Responsive OLED-black and sepia design
-- Original, clearly labelled studio/spec video samples
-- No analytics trackers, contact form, credentials or internal dashboard
-- Contact channel intentionally remains unpublished until configured
+- No fabricated case studies, revenue or agent-count claims.
+- No external analytics, tracking pixels or form collection.
+- Responsive editorial design in OLED black and sepia.
+- IntersectionObserver scroll reveals, lightweight canvas network field, card tilt, mobile nav and reduced-motion support.
+- Contact channel intentionally remains unpublished until the company inbox is configured.
 
-Hosted with GitHub Pages.
+Local preview: `python3 -m http.server 4173 --directory site`
+
+Cloudflare Pages free limits and deployment notes: `docs/WEBSITE_DEPLOYMENT.md`.
