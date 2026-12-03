@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "content": "original Open-Ends brand explainer",
+  "source_class": "synthetic_original",
+  "generated_graphics": 5,
+  "voice": "local espeak-ng en-gb",
+  "duration_seconds": 20.9,
+  "audio_duration_seconds": 20.9,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "bytes": 2746209,
+  "public_site_video": "/assets/open-ends-dashboard-truth.mp4",
+  "publishing": "company website sample only; social platform posting not enabled",
+  "copyrighted_third_party_media": false
+}

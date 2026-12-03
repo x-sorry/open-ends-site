@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "content": "Year-end, without the scramble",
+  "industry": "ACCOUNTING",
+  "source_class": "synthetic_original_spec_concept",
+  "client_work": false,
+  "voice": "local espeak-ng en-gb",
+  "duration_seconds": 27.0,
+  "voiceover_duration_seconds": 25.64,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "public_site_video": "/assets/accounting-checklist.mp4",
+  "poster": "/assets/accounting-checklist-poster.png",
+  "publishing": "website concept sample only; no client endorsement; social posting not enabled",
+  "copyrighted_third_party_media": false,
+  "description": "A general record-keeping checklist concept. Not tax advice and not client work."
+}
