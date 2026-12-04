@@ -13,7 +13,8 @@
   "audio_codec": "aac",
   "public_site_video": "/assets/home-upgrade-checklist.mp4",
   "poster": "/assets/home-upgrade-checklist-poster.png",
-  "publishing": "website concept sample only; no client endorsement; social posting not enabled",
+  "publishing": "INTERNAL TEST ONLY \u2014 website concept sample only; no client endorsement; social posting not enabled; publishable=false",
+  "publishable": false,
   "copyrighted_third_party_media": false,
   "description": "A general project-planning concept. Product and installation details require client review; not client work."
 }

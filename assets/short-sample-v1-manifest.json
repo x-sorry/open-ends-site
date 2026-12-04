@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "content": "One clear surface — original synthetic short-form sample",
+  "source_class": "synthetic_original",
+  "client_work": false,
+  "duration_seconds": 26.05,
+  "voice": "locally generated narration (voice source not independently verified in this audit)",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "video_codec": "h264",
+  "audio_codec": "aac",
+  "public_site_video": "/assets/short-sample-v1.mp4",
+  "poster": "/assets/short-sample-v1.jpg",
+  "publishing": "website concept sample only; social platform posting not enabled",
+  "copyrighted_third_party_media": false,
+  "note": "Manifest added during packaging quality audit (task 28ab8d20c74a). All duration/codec/resolution values verified with ffprobe against site/assets/short-sample-v1.mp4. Voice source is stated by site copy only and is not independently verified."
+}
