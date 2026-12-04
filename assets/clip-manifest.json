@@ -10,8 +10,9 @@
   "fps": 30,
   "video_codec": "h264",
   "audio_codec": "aac",
-  "bytes": 2746209,
+  "bytes": 2929783,
   "public_site_video": "/assets/open-ends-dashboard-truth.mp4",
-  "publishing": "company website sample only; social platform posting not enabled",
+  "publishing": "INTERNAL TEST ONLY \u2014 company website sample only; social platform posting not enabled; publishable=false",
+  "publishable": false,
   "copyrighted_third_party_media": false
 }

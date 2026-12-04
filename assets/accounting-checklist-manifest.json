@@ -13,7 +13,8 @@
   "audio_codec": "aac",
   "public_site_video": "/assets/accounting-checklist.mp4",
   "poster": "/assets/accounting-checklist-poster.png",
-  "publishing": "website concept sample only; no client endorsement; social posting not enabled",
+  "publishing": "INTERNAL TEST ONLY \u2014 website concept sample only; no client endorsement; social posting not enabled; publishable=false",
+  "publishable": false,
   "copyrighted_third_party_media": false,
   "description": "A general record-keeping checklist concept. Not tax advice and not client work."
 }
